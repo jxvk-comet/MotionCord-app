@@ -8,7 +8,7 @@ An independent Discord client for Android, with a core in Rust and a liquid glas
 
 | | |
 |---|---|
-| Version | 0.10.0 beta |
+| Version | 1.0.0 |
 | Runs on | Android 12 or later, 64-bit |
 | Price | Free, no ads |
 | Website | [jxvk-comet.github.io/MotionCord-app](https://jxvk-comet.github.io/MotionCord-app/) |
@@ -18,7 +18,9 @@ An independent Discord client for Android, with a core in Rust and a liquid glas
 
 ## What it does
 
-- Voice calls with Discord's end-to-end encryption
+- Voice calls with Discord's end-to-end encryption, and the soundboard
+- Swipe between the chat and the channels, right where you left them
+- Photos and videos over Discord's limit are made smaller for you
 - Slash commands, bot buttons and cards
 - Mentions, reactions, server emoji, GIFs, forums and threads
 - Members, media, pins, links and files of every chat
@@ -30,6 +32,8 @@ An independent Discord client for Android, with a core in Rust and a liquid glas
 Still missing: video, screen sharing, and commands that need a file.
 
 ## News
+
+**1.0.0**: everything is free, a new swipe between chat and channels, bigger photos and videos, soundboard in calls, role icons in profiles, simpler settings.
 
 **0.10.0**: your own photo or GIF as avatar and banner, fixed bot buttons and code blocks, a text magnifier, a new Sky theme.
 
