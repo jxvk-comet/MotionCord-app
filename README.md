@@ -12,7 +12,8 @@ An independent Discord client for Android, with a core in Rust and a liquid glas
 | Runs on | Android 12 or later, 64-bit |
 | Price | Free, no ads |
 | Website | [jxvk-comet.github.io/MotionCord-app](https://jxvk-comet.github.io/MotionCord-app/) |
-| Get it | [discord.gg/motionos](https://discord.gg/motionos) |
+| Download | [MotionCord.apk](https://jxvk-comet.github.io/MotionCord-app/MotionCord.apk?v=1.0.0), 11.7 MB |
+| Help | [discord.gg/motionos](https://discord.gg/motionos) |
 
 <img src="media/server.png" width="270" alt="A server's page"> <img src="media/settings.png" width="270" alt="Themes and accent colours">
 
