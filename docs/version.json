@@ -1,11 +1,14 @@
 {
- "code": 16,
- "name": "1.0.0",
- "size": 11684569,
- "sha256": "599b65b4834691e9cab7437219537fa27fd59eb7c2e35605dd912c8d4fdccd3f",
+ "code": 19,
+ "name": "1.0.2",
+ "size": 11721749,
+ "sha256": "283eb63835e73ba561c62074894c810ce60b0c79af950b7e9448db07afd30e91",
  "notes": [
-  "Everything is free",
-  "A new swipe between chat and channels",
-  "Bigger photos and videos, soundboard in calls"
+  "Fixed the crash at login on many phones",
+  "New versions now arrive inside the app",
+  "Messages are in one list, swipe left on any of them to reply",
+  "Mark all as read works for servers too",
+  "Messages from blocked people are hidden",
+  "Replies always go through"
  ]
 }
